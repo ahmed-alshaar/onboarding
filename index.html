@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onboarding</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script> window.FontAwesomeConfig = { autoReplaceSvg: 'nest' };</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        inter: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'brand-dark-bg': '#1e2027',
+                        'brand-sidebar': '#282a33',
+                        'brand-card': '#2f323d',
+                        'brand-primary': '#a0a7f7',
+                        'brand-secondary': '#8b949e',
+                        'brand-accent': '#6c77d9',
+                        'brand-border': '#3a3e4a',
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar { display: none;}
+        .slide-indicator {
+            transition: all 0.3s ease;
+        }
+        .slide-indicator.active {
+            width: 24px;
+            background: #a0a7f7;
+        }
+    </style>
+</head>
+<body class="bg-brand-dark-bg font-inter text-white antialiased">
+    <div id="mobile-onboarding-container" class="flex flex-col h-[840px] w-full max-w-[375px] mx-auto relative overflow-hidden">
+        
+        <header id="onboarding-header" class="flex-shrink-0 px-4 py-4 flex items-center justify-between">
+            <div id="logo-section" class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-gradient-to-tr from-brand-primary to-purple-500 rounded-lg flex items-center justify-center">
+                    <i class="fa-solid fa-cube text-white text-base"></i>
+                </div>
+                <h1 class="text-lg font-bold text-gray-200">VFX Suite</h1>
+            </div>
+            <button id="skip-btn" class="text-brand-secondary hover:text-white transition-colors duration-200 text-sm font-medium">
+                Skip
+            </button>
+        </header>
+
+        <main id="onboarding-content" class="flex-1 overflow-hidden relative">
+            <div id="slides-wrapper" class="h-full transition-transform duration-500 ease-out flex">
+                
+                <div id="slide-1" class="w-full flex-shrink-0 flex flex-col px-6 py-8">
+                    <div class="flex-1 flex flex-col items-center justify-center">
+                        <div class="w-full max-w-[280px] h-[280px] mb-8 relative">
+                            <div class="absolute inset-0 bg-gradient-to-br from-brand-accent/20 to-purple-600/20 rounded-3xl blur-3xl"></div>
+                            <div class="relative w-full h-full flex items-center justify-center">
+                                <div class="w-48 h-48 rounded-3xl bg-gradient-to-br from-brand-accent to-purple-600 flex items-center justify-center shadow-2xl">
+                                    <i class="fa-solid fa-cube text-white text-7xl"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <h2 class="text-2xl font-bold text-white text-center mb-3">Welcome to VFX Suite</h2>
+                        <p class="text-sm text-brand-secondary text-center leading-relaxed px-4">
+                            Your all-in-one platform for managing professional VFX software licenses, installations, and updates
+                        </p>
+                    </div>
+                </div>
+
+                <div id="slide-2" class="w-full flex-shrink-0 flex flex-col px-6 py-8">
+                    <div class="flex-1 flex flex-col items-center justify-center">
+                        <div class="w-full max-w-[280px] h-[280px] mb-8 relative">
+                            <div class="absolute inset-0 bg-gradient-to-br from-blue-500/20 to-cyan-500/20 rounded-3xl blur-3xl"></div>
+                            <div class="relative w-full h-full flex items-center justify-center">
+                                <div class="w-48 h-48 rounded-3xl bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center shadow-2xl relative overflow-hidden">
+                                    <div class="absolute inset-0 bg-white/10"></div>
+                                    <i class="fa-solid fa-download text-white text-7xl relative z-10"></i>
+                                    <div class="absolute bottom-4 left-4 right-4 bg-white/20 backdrop-blur-sm rounded-lg p-2">
+                                        <div class="h-2 bg-white/40 rounded-full overflow-hidden">
+                                            <div class="h-full w-3/4 bg-white rounded-full"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <h2 class="text-2xl font-bold text-white text-center mb-3">Install & Update</h2>
+                        <p class="text-sm text-brand-secondary text-center leading-relaxed px-4">
+                            Easily install new software and keep all your VFX tools updated with just one click
+                        </p>
+                    </div>
+                </div>
+
+                <div id="slide-3" class="w-full flex-shrink-0 flex flex-col px-6 py-8">
+                    <div class="flex-1 flex flex-col items-center justify-center">
+                        <div class="w-full max-w-[280px] h-[280px] mb-8 relative">
+                            <div class="absolute inset-0 bg-gradient-to-br from-green-500/20 to-emerald-500/20 rounded-3xl blur-3xl"></div>
+                            <div class="relative w-full h-full flex items-center justify-center">
+                                <div class="w-48 h-48 rounded-3xl bg-gradient-to-br from-green-500 to-emerald-500 flex items-center justify-center shadow-2xl relative overflow-hidden">
+                                    <div class="absolute inset-0 bg-white/10"></div>
+                                    <i class="fa-solid fa-key text-white text-6xl relative z-10"></i>
+                                    <div class="absolute top-4 right-4 w-10 h-10 bg-white/30 backdrop-blur-sm rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-check text-white text-sm"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <h2 class="text-2xl font-bold text-white text-center mb-3">Manage Licenses</h2>
+                        <p class="text-sm text-brand-secondary text-center leading-relaxed px-4">
+                            Switch between licenses, track subscriptions, and manage your entire software portfolio
+                        </p>
+                    </div>
+                </div>
+
+                <div id="slide-4" class="w-full flex-shrink-0 flex flex-col px-6 py-8">
+                    <div class="flex-1 flex flex-col items-center justify-center">
+                        <div class="w-full max-w-[280px] h-[280px] mb-8 relative">
+                            <div class="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-pink-500/20 rounded-3xl blur-3xl"></div>
+                            <div class="relative w-full h-full flex items-center justify-center">
+                                <div class="w-48 h-48 rounded-3xl bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center shadow-2xl relative overflow-hidden">
+                                    <div class="absolute inset-0 bg-white/10"></div>
+                                    <div class="relative z-10 flex flex-col items-center gap-3">
+                                        <i class="fa-solid fa-layer-group text-white text-5xl"></i>
+                                        <div class="flex gap-2">
+                                            <div class="w-12 h-12 bg-white/30 backdrop-blur-sm rounded-lg flex items-center justify-center">
+                                                <i class="fa-solid fa-cube text-white text-lg"></i>
+                                            </div>
+                                            <div class="w-12 h-12 bg-white/30 backdrop-blur-sm rounded-lg flex items-center justify-center">
+                                                <i class="fa-solid fa-palette text-white text-lg"></i>
+                                            </div>
+                                            <div class="w-12 h-12 bg-white/30 backdrop-blur-sm rounded-lg flex items-center justify-center">
+                                                <i class="fa-solid fa-wand-magic-sparkles text-white text-lg"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <h2 class="text-2xl font-bold text-white text-center mb-3">All-in-One Bundle</h2>
+                        <p class="text-sm text-brand-secondary text-center leading-relaxed px-4">
+                            Get access to all 5 professional VFX tools with our complete bundle and save up to 20%
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+
+        <div id="onboarding-footer" class="flex-shrink-0 px-6 pb-8">
+            <div id="slide-indicators" class="flex items-center justify-center gap-2 mb-8">
+                <div class="slide-indicator active h-2 w-6 bg-brand-primary rounded-full"></div>
+                <div class="slide-indicator h-2 w-2 bg-brand-border rounded-full"></div>
+                <div class="slide-indicator h-2 w-2 bg-brand-border rounded-full"></div>
+                <div class="slide-indicator h-2 w-2 bg-brand-border rounded-full"></div>
+            </div>
+
+            <button id="next-btn" class="w-full bg-brand-accent hover:bg-brand-primary text-white font-semibold text-base py-4 rounded-full transition-all duration-200 shadow-lg mb-3">
+                Next
+            </button>
+
+            <div class="flex items-center justify-center gap-2 text-xs text-brand-secondary">
+                <span id="slide-counter">1</span>
+                <span>/</span>
+                <span>4</span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const totalSlides = 4;
+        const slidesWrapper = document.getElementById('slides-wrapper');
+        const indicators = document.querySelectorAll('.slide-indicator');
+        const nextBtn = document.getElementById('next-btn');
+        const skipBtn = document.getElementById('skip-btn');
+        const slideCounter = document.getElementById('slide-counter');
+
+        function updateSlide() {
+            slidesWrapper.style.transform = `translateX(-${currentSlide * 100}%)`;
+            
+            indicators.forEach((indicator, index) => {
+                if (index === currentSlide) {
+                    indicator.classList.add('active');
+                } else {
+                    indicator.classList.remove('active');
+                }
+            });
+
+            slideCounter.textContent = currentSlide + 1;
+
+            if (currentSlide === totalSlides - 1) {
+                nextBtn.textContent = 'Get Started';
+            } else {
+                nextBtn.textContent = 'Next';
+            }
+        }
+
+        nextBtn.addEventListener('click', function() {
+            if (currentSlide < totalSlides - 1) {
+                currentSlide++;
+                updateSlide();
+            } else {
+                finishOnboarding();
+            }
+        });
+
+        skipBtn.addEventListener('click', function() {
+            finishOnboarding();
+        });
+
+        indicators.forEach((indicator, index) => {
+            indicator.addEventListener('click', function() {
+                currentSlide = index;
+                updateSlide();
+            });
+        });
+
+        function finishOnboarding() {
+            const container = document.getElementById('mobile-onboarding-container');
+            container.style.opacity = '0';
+            container.style.transform = 'scale(0.95)';
+            container.style.transition = 'all 0.3s ease-out';
+        }
+
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        slidesWrapper.addEventListener('touchstart', function(e) {
+            touchStartX = e.changedTouches[0].screenX;
+        });
+
+        slidesWrapper.addEventListener('touchend', function(e) {
+            touchEndX = e.changedTouches[0].screenX;
+            handleSwipe();
+        });
+
+        function handleSwipe() {
+            if (touchStartX - touchEndX > 50 && currentSlide < totalSlides - 1) {
+                currentSlide++;
+                updateSlide();
+            }
+            if (touchEndX - touchStartX > 50 && currentSlide > 0) {
+                currentSlide--;
+                updateSlide();
+            }
+        }
+    </script>
+</body>
+</html>
